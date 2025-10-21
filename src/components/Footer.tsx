@@ -59,14 +59,6 @@ const Footer = () => {
             <ul className="space-y-3 text-gray-400">
               <li>
                 <Link
-                  href="/help"
-                  className="hover:text-white transition-colors hover:underline"
-                >
-                  Help Center
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/contact"
                   className="hover:text-white transition-colors hover:underline"
                 >

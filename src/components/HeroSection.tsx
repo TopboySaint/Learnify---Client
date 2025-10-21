@@ -13,7 +13,7 @@ const HeroSection = () => {
           <div className="space-y-8">
             <div className="inline-flex items-center px-4 py-2 bg-indigo-100 text-indigo-700 rounded-full text-sm font-medium">
               <span className="w-2 h-2 bg-indigo-600 rounded-full mr-2 animate-pulse"></span>
-              Join 50,000+ learners worldwide
+              Join 5,000+ learners worldwide
             </div>
             <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight">
               Master New Skills,
