@@ -2,139 +2,123 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, User, ArrowRight, BookOpen } from "lucide-react";
-import AuthLogo from "@/components/auth/AuthLogo";
-import FormInput from "@/components/auth/FormInput";
-import PasswordInput from "@/components/auth/PasswordInput";
-import SocialLoginButtons from "@/components/auth/SocialLoginButtons";
+import { BookOpen } from "lucide-react";
 
 const SignupPage = () => {
   return (
-    <div className="min-h-screen flex">
-      {/* Left Side - Signup Form */}
-      <div className="flex-1 flex items-center justify-center px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-md w-full space-y-8">
-          {/* Logo */}
-          <AuthLogo
-            title="Create your account"
-            subtitle="Start your learning journey today"
-          />
+    <div className="min-h-screen bg-gray-50 relative overflow-hidden">
+      {/* Decorative circles */}
+      <div className="absolute top-10 left-10 w-20 h-20 bg-indigo-200 rounded-full opacity-50"></div>
+      <div className="absolute top-40 right-20 w-16 h-16 bg-purple-200 rounded-full opacity-50"></div>
+      <div className="absolute bottom-20 left-1/4 w-12 h-12 bg-pink-200 rounded-full opacity-50"></div>
+      <div className="absolute bottom-40 right-1/3 w-24 h-24 bg-indigo-100 rounded-full opacity-40"></div>
 
-          {/* Signup Form */}
-          <form className="mt-8 space-y-6">
-            <div className="space-y-4">
-              {/* Name Input */}
-              <FormInput
-                id="name"
-                name="name"
-                type="text"
-                label="Full Name"
-                icon={User}
-                placeholder="John Doe"
-              />
-
-              {/* Email Input */}
-              <FormInput
-                id="email"
-                name="email"
-                type="email"
-                label="Email Address"
-                icon={Mail}
-                placeholder="john@example.com"
-              />
-
-              {/* Password Input */}
-              <PasswordInput
-                id="password"
-                name="password"
-                label="Password"
-                placeholder="••••••••"
-              />
+      <div className="min-h-screen flex items-center justify-center px-4 py-12 relative z-10">
+        <div className="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+          {/* Left Side - Form */}
+          <div className="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+            {/* Logo */}
+            <div className="flex items-center gap-3 mb-8">
+              <div className="bg-indigo-600 p-2.5 rounded-xl">
+                <BookOpen className="h-7 w-7 text-white" />
+              </div>
+              <div>
+                <span className="text-sm text-gray-500 block">eLearning</span>
+                <span className="text-2xl font-bold text-gray-900">Learnify</span>
+              </div>
             </div>
 
-            {/* Terms & Conditions */}
-            <div className="flex items-center">
-              <input
-                id="terms"
-                name="terms"
-                type="checkbox"
-                className="h-4 w-4 text-indigo-600 focus:ring-indigo-600 border-gray-300 rounded"
-              />
-              <label htmlFor="terms" className="ml-2 block text-sm text-gray-700">
-                I agree to the{" "}
-                <Link href="/terms" className="text-indigo-600 hover:text-indigo-700 font-medium">
-                  Terms of Service
-                </Link>{" "}
-                and{" "}
-                <Link href="/privacy" className="text-indigo-600 hover:text-indigo-700 font-medium">
-                  Privacy Policy
-                </Link>
-              </label>
-            </div>
+            {/* Title */}
+            <h1 className="text-3xl font-bold text-gray-900 mb-2">Register</h1>
+            <p className="text-gray-500 mb-8">
+              Silahkan input username dan password untuk registrasi
+            </p>
 
-            {/* Submit Button */}
-            <button
-              type="submit"
-              className="w-full flex items-center justify-center bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700 transition-all font-semibold text-lg shadow-lg hover:shadow-xl group"
-            >
-              Create Account
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-            </button>
+            {/* Form */}
+            <form className="space-y-5">
+              {/* Name */}
+              <div>
+                <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
+                  Nama Lengkap
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="John Doe"
+                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
+                />
+              </div>
 
-            <SocialLoginButtons />
+              {/* Email */}
+              <div>
+                <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
+                  Email
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="imanaidil5@gmail.com"
+                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
+                />
+              </div>
+
+              {/* Password */}
+              <div>
+                <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-2">
+                  Kata Sandi
+                </label>
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  placeholder="••••••••"
+                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
+                />
+              </div>
+
+              {/* Remember Me */}
+              <div className="flex items-center">
+                <input
+                  id="remember"
+                  name="remember"
+                  type="checkbox"
+                  className="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
+                />
+                <label htmlFor="remember" className="ml-2 block text-sm text-gray-700">
+                  Ingat saya
+                </label>
+              </div>
+
+              {/* Submit Button */}
+              <button
+                type="submit"
+                className="w-full bg-indigo-600 text-white py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition-colors shadow-lg hover:shadow-xl"
+              >
+                Register
+              </button>
+            </form>
 
             {/* Login Link */}
-            <p className="text-center text-sm text-gray-600">
-              Already have an account?{" "}
+            <p className="text-center text-sm text-gray-600 mt-6">
+              Belum punya akun?{" "}
               <Link href="/login" className="font-semibold text-indigo-600 hover:text-indigo-700">
-                Sign in
+                Login disini
               </Link>
             </p>
-          </form>
-        </div>
-      </div>
+          </div>
 
-      {/* Right Side - Image & Info */}
-      <div className="hidden lg:flex lg:flex-1 relative bg-indigo-600">
-        <div className="absolute inset-0">
-          <Image
-            src="/wes-hicks-4-EeTnaC1S4-unsplash.jpg"
-            alt="Students learning"
-            fill
-            className="object-cover opacity-20"
-          />
-        </div>
-        <div className="relative z-10 flex flex-col justify-center px-12 text-white">
-          <h2 className="text-4xl font-bold mb-6">
-            Join 50,000+ Learners Worldwide
-          </h2>
-          <div className="space-y-4">
-            <div className="flex items-start gap-4">
-              <div className="bg-white/20 p-2 rounded-lg">
-                <BookOpen className="h-6 w-6" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-lg">10,000+ Courses</h3>
-                <p className="text-indigo-100">Access a vast library of expert-led courses</p>
-              </div>
-            </div>
-            <div className="flex items-start gap-4">
-              <div className="bg-white/20 p-2 rounded-lg">
-                <User className="h-6 w-6" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-lg">Learn at Your Pace</h3>
-                <p className="text-indigo-100">Flexible schedule, lifetime access</p>
-              </div>
-            </div>
-            <div className="flex items-start gap-4">
-              <div className="bg-white/20 p-2 rounded-lg">
-                <ArrowRight className="h-6 w-6" />
-              </div>
-              <div>
-                <h3 className="font-semibold text-lg">Career Growth</h3>
-                <p className="text-indigo-100">Earn certificates and advance your career</p>
-              </div>
+          {/* Right Side - Image */}
+          <div className="hidden md:block">
+            <div className="relative">
+              <Image
+                src="/Pair programming-bro.png"
+                alt="Learning illustration"
+                width={600}
+                height={500}
+                className="rounded-3xl shadow-2xl"
+              />
             </div>
           </div>
         </div>
