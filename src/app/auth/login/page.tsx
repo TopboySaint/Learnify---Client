@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { BookOpen, Eye, EyeOff } from "lucide-react";
+import { BookOpen, Mail } from "lucide-react";
 import { useState, useEffect } from "react";
+import FormInput from "@/components/user/auth/FormInput";
+import PasswordInput from "@/components/user/auth/PasswordInput";
 
 const LoginPage = () => {
-  const [showPassword, setShowPassword] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -48,45 +49,22 @@ const LoginPage = () => {
             {/* Form */}
             <form className="space-y-5">
               {/* Email */}
-              <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                  Email
-                </label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  placeholder="imanaidil5@gmail.com"
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
-                />
-              </div>
+              <FormInput
+                id="email"
+                name="email"
+                type="email"
+                label="Email"
+                icon={Mail}
+                placeholder="john.doe@example.com"
+              />
 
               {/* Password */}
-              <div>
-                <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-2">
-                  Password
-                </label>
-                <div className="relative">
-                  <input
-                    id="password"
-                    name="password"
-                    type={showPassword ? "text" : "password"}
-                    placeholder="••••••••"
-                    className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors pr-12"
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setShowPassword(!showPassword)}
-                    className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
-                  >
-                    {showPassword ? (
-                      <EyeOff className="h-5 w-5" />
-                    ) : (
-                      <Eye className="h-5 w-5" />
-                    )}
-                  </button>
-                </div>
-              </div>
+              <PasswordInput
+                id="password"
+                name="password"
+                label="Password"
+                placeholder="••••••••"
+              />
 
               {/* Submit Button */}
               <button
@@ -100,7 +78,7 @@ const LoginPage = () => {
             {/* Signup Link */}
             <p className="text-center text-sm text-gray-600 mt-6">
               Don&apos;t have an account?{" "}
-              <Link href="/signup" className="font-semibold text-indigo-600 hover:text-indigo-700">
+              <Link href="/auth/signup" className="font-semibold text-indigo-600 hover:text-indigo-700">
                 Sign up here
               </Link>
             </p>

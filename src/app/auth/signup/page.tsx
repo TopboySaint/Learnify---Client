@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { BookOpen } from "lucide-react";
+import { BookOpen, User, Mail } from "lucide-react";
+import FormInput from "@/components/user/auth/FormInput";
+import PasswordInput from "@/components/user/auth/PasswordInput";
 
 const SignupPage = () => {
   return (
@@ -35,47 +37,51 @@ const SignupPage = () => {
 
             {/* Form */}
             <form className="space-y-5">
-              {/* Name */}
-              <div>
-                <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                  Full Name
-                </label>
-                <input
-                  id="name"
-                  name="name"
-                  type="text"
-                  placeholder="SAINT Develops"
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
-                />
-              </div>
+              {/* First Name */}
+              <FormInput
+                id="firstName"
+                name="firstName"
+                type="text"
+                label="First Name"
+                icon={User}
+                placeholder="John"
+              />
+
+              {/* Last Name */}
+              <FormInput
+                id="lastName"
+                name="lastName"
+                type="text"
+                label="Last Name"
+                icon={User}
+                placeholder="Doe"
+              />
 
               {/* Email */}
-              <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                  Email
-                </label>
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  placeholder="imanaidil5@gmail.com"
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
-                />
-              </div>
+              <FormInput
+                id="email"
+                name="email"
+                type="email"
+                label="Email"
+                icon={Mail}
+                placeholder="john.doe@example.com"
+              />
 
               {/* Password */}
-              <div>
-                <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-2">
-                  Password
-                </label>
-                <input
-                  id="password"
-                  name="password"
-                  type="password"
-                  placeholder="••••••••"
-                  className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
-                />
-              </div>
+              <PasswordInput
+                id="password"
+                name="password"
+                label="Password"
+                placeholder="••••••••"
+              />
+
+              {/* Confirm Password */}
+              <PasswordInput
+                id="confirmPassword"
+                name="confirmPassword"
+                label="Confirm Password"
+                placeholder="••••••••"
+              />
 
               {/* Submit Button */}
               <button
@@ -89,7 +95,7 @@ const SignupPage = () => {
             {/* Login Link */}
             <p className="text-center text-sm text-gray-600 mt-6">
               Already have an account?{" "}
-              <Link href="/login" className="font-semibold text-indigo-600 hover:text-indigo-700">
+              <Link href="/auth/login" className="font-semibold text-indigo-600 hover:text-indigo-700">
                 Login here
               </Link>
             </p>
