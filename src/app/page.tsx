@@ -1,9 +1,9 @@
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import FeaturesSection from "@/components/FeaturesSection";
-import BenefitsSection from "@/components/BenefitsSection";
-import CTASection from "@/components/CTASection";
-import Footer from "@/components/Footer";
+import Navbar from "@/components/user/Navbar";
+import HeroSection from "@/components/user/HeroSection";
+import FeaturesSection from "@/components/user/FeaturesSection";
+import BenefitsSection from "@/components/user/BenefitsSection";
+import CTASection from "@/components/user/CTASection";
+import Footer from "@/components/user/Footer";
 
 const LandingPage = () => {
   return (
