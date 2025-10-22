@@ -1,12 +1,8 @@
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
 
 const ContactPage = () => {
   return (
     <div className="min-h-screen bg-white">
-      <Navbar />
-
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-indigo-50">
         <div className="max-w-4xl mx-auto text-center">
@@ -172,8 +168,6 @@ const ContactPage = () => {
           </div>
         </div>
       </section>
-
-      <Footer />
     </div>
   );
 };

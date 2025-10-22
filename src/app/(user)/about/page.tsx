@@ -1,12 +1,8 @@
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 import { CheckCircle } from "lucide-react";
 
 const AboutPage = () => {
   return (
     <div className="min-h-screen bg-white">
-      <Navbar />
-
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-indigo-50">
         <div className="max-w-7xl mx-auto text-center">
@@ -145,8 +141,6 @@ const AboutPage = () => {
           </div>
         </div>
       </section>
-
-      <Footer />
     </div>
   );
 };
