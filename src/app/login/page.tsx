@@ -42,7 +42,7 @@ const LoginPage = () => {
             {/* Title */}
             <h1 className="text-3xl font-bold text-gray-900 mb-2">Login</h1>
             <p className="text-gray-500 mb-8">
-              Silahkan input username dan password untuk login
+              Please enter your username and password to login
             </p>
 
             {/* Form */}
@@ -64,7 +64,7 @@ const LoginPage = () => {
               {/* Password */}
               <div>
                 <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-2">
-                  Kata Sandi
+                  Password
                 </label>
                 <div className="relative">
                   <input
@@ -88,27 +88,6 @@ const LoginPage = () => {
                 </div>
               </div>
 
-              {/* Remember Me & Forgot Password */}
-              <div className="flex items-center justify-between">
-                <div className="flex items-center">
-                  <input
-                    id="remember"
-                    name="remember"
-                    type="checkbox"
-                    className="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
-                  />
-                  <label htmlFor="remember" className="ml-2 block text-sm text-gray-700">
-                    Ingat saya
-                  </label>
-                </div>
-                <Link
-                  href="/forgot-password"
-                  className="text-sm font-medium text-indigo-600 hover:text-indigo-700"
-                >
-                  Lupa Kata Sandi ?
-                </Link>
-              </div>
-
               {/* Submit Button */}
               <button
                 type="submit"
@@ -120,9 +99,9 @@ const LoginPage = () => {
 
             {/* Signup Link */}
             <p className="text-center text-sm text-gray-600 mt-6">
-              Belum punya akun?{" "}
+              Don&apos;t have an account?{" "}
               <Link href="/signup" className="font-semibold text-indigo-600 hover:text-indigo-700">
-                Register disini
+                Sign up here
               </Link>
             </p>
           </div>

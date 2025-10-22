@@ -23,15 +23,14 @@ const SignupPage = () => {
                 <BookOpen className="h-7 w-7 text-white" />
               </div>
               <div>
-                <span className="text-sm text-gray-500 block">eLearning</span>
                 <span className="text-2xl font-bold text-gray-900">Learnify</span>
               </div>
             </div>
 
             {/* Title */}
-            <h1 className="text-3xl font-bold text-gray-900 mb-2">Register</h1>
+            <h1 className="text-3xl font-bold text-gray-900 mb-2">Sign Up</h1>
             <p className="text-gray-500 mb-8">
-              Silahkan input username dan password untuk registrasi
+              Please enter your information to create an account
             </p>
 
             {/* Form */}
@@ -39,13 +38,13 @@ const SignupPage = () => {
               {/* Name */}
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                  Nama Lengkap
+                  Full Name
                 </label>
                 <input
                   id="name"
                   name="name"
                   type="text"
-                  placeholder="John Doe"
+                  placeholder="SAINT Develops"
                   className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:outline-none transition-colors"
                 />
               </div>
@@ -67,7 +66,7 @@ const SignupPage = () => {
               {/* Password */}
               <div>
                 <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-2">
-                  Kata Sandi
+                  Password
                 </label>
                 <input
                   id="password"
@@ -78,33 +77,20 @@ const SignupPage = () => {
                 />
               </div>
 
-              {/* Remember Me */}
-              <div className="flex items-center">
-                <input
-                  id="remember"
-                  name="remember"
-                  type="checkbox"
-                  className="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
-                />
-                <label htmlFor="remember" className="ml-2 block text-sm text-gray-700">
-                  Ingat saya
-                </label>
-              </div>
-
               {/* Submit Button */}
               <button
                 type="submit"
                 className="w-full bg-indigo-600 text-white py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition-colors shadow-lg hover:shadow-xl"
               >
-                Register
+                Sign Up
               </button>
             </form>
 
             {/* Login Link */}
             <p className="text-center text-sm text-gray-600 mt-6">
-              Belum punya akun?{" "}
+              Already have an account?{" "}
               <Link href="/login" className="font-semibold text-indigo-600 hover:text-indigo-700">
-                Login disini
+                Login here
               </Link>
             </p>
           </div>
