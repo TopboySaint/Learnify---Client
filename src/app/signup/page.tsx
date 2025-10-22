@@ -20,7 +20,7 @@ const SignupPage = () => {
             {/* Logo */}
             <div className="flex items-center gap-3 mb-8">
               <div className="bg-indigo-600 p-2.5 rounded-xl">
-                <BookOpen className="h-7 w-7 text-white" />
+                <Link href={'/'}><BookOpen className="h-7 w-7 text-white" /></Link>
               </div>
               <div>
                 <span className="text-2xl font-bold text-gray-900">Learnify</span>

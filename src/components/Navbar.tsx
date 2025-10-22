@@ -1,9 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { BookOpen, Menu } from "lucide-react";
+import { BookOpen, Menu, X } from "lucide-react";
+import { useState } from "react";
 
 const Navbar = () => {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   return (
     <nav className="fixed top-0 w-full bg-white shadow-sm z-50 border-b border-gray-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -65,10 +68,74 @@ const Navbar = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <button className="md:hidden p-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg transition">
-            <Menu className="h-6 w-6" />
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="md:hidden p-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-lg transition"
+          >
+            {mobileMenuOpen ? (
+              <X className="h-6 w-6" />
+            ) : (
+              <Menu className="h-6 w-6" />
+            )}
           </button>
         </div>
+
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <div className="md:hidden border-t border-gray-100">
+            <div className="px-2 pt-2 pb-3 space-y-1">
+              <Link
+                href="/courses"
+                className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Courses
+              </Link>
+              <Link
+                href="/projects"
+                className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Projects
+              </Link>
+              <Link
+                href="/about"
+                className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                About Us
+              </Link>
+              <Link
+                href="/faq"
+                className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                FAQ
+              </Link>
+              <Link
+                href="/contact"
+                className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Contact
+              </Link>
+              <Link
+                href="/login"
+                className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Login
+              </Link>
+              <Link
+                href="/signup"
+                className="block mx-2 mt-2 bg-indigo-600 text-white px-4 py-3 rounded-lg hover:bg-indigo-700 transition-all font-semibold text-center"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Join for Free
+              </Link>
+            </div>
+          </div>
+        )}
       </div>
     </nav>
   );
