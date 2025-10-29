@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { GraduationCap, Mail } from "lucide-react";
 import { useState, useEffect } from "react";
 import FormInput from "@/components/user/auth/FormInput";
@@ -26,8 +27,8 @@ const InstructorLoginPage = () => {
       <div className="absolute bottom-40 left-1/3 w-24 h-24 bg-purple-100 rounded-full opacity-40"></div>
 
       <div className="min-h-screen flex items-center justify-center px-4 py-12 relative z-10">
-        <div className="max-w-md w-full">
-          {/* Form Card */}
+        <div className="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+          {/* Left Side - Form */}
           <div className="bg-white rounded-3xl shadow-xl p-8 md:p-12">
             {/* Logo */}
             <div className="flex items-center gap-3 mb-8">
@@ -93,6 +94,19 @@ const InstructorLoginPage = () => {
                   Student sign in
                 </Link>
               </p>
+            </div>
+          </div>
+
+          {/* Right Side - Image */}
+          <div className="hidden md:block">
+            <div className="relative">
+              <Image
+                src="/Kids Studying from Home-rafiki.png"
+                alt="Instructor teaching illustration"
+                width={600}
+                height={500}
+                className="rounded-3xl shadow-2xl"
+              />
             </div>
           </div>
         </div>
