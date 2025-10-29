@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { BookOpen, Menu, X } from "lucide-react";
+import { BookOpen, Menu, X, GraduationCap } from "lucide-react";
 import { useState } from "react";
 
 const Navbar = () => {
@@ -53,6 +53,16 @@ const Navbar = () => {
             >
               Contact
             </Link>
+            
+            {/* Instructor Portal - Purple Badge */}
+            <Link
+              href="/instructor/auth/login"
+              className="px-4 py-2 text-purple-600 hover:text-purple-700 font-medium transition-colors rounded-lg hover:bg-purple-50 flex items-center gap-2 ml-2"
+            >
+              <GraduationCap className="h-4 w-4" />
+              Teach on Learnify
+            </Link>
+            
             <Link
               href="/auth/login"
               className="px-4 py-2 text-gray-600 hover:text-indigo-600 font-medium transition-colors rounded-lg hover:bg-indigo-50 ml-4"
@@ -119,6 +129,19 @@ const Navbar = () => {
               >
                 Contact
               </Link>
+              
+              {/* Instructor Portal Link */}
+              <div className="border-t border-gray-200 my-2 pt-2">
+                <Link
+                  href="/instructor/auth/login"
+                  className="flex items-center gap-2 px-4 py-3 text-purple-600 hover:text-purple-700 hover:bg-purple-50 font-medium transition-colors rounded-lg"
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  <GraduationCap className="h-4 w-4" />
+                  Teach on Learnify
+                </Link>
+              </div>
+              
               <Link
                 href="/auth/login"
                 className="block px-4 py-3 text-gray-600 hover:text-indigo-600 hover:bg-indigo-50 font-medium transition-colors rounded-lg"
