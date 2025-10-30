@@ -27,7 +27,7 @@ const HeroSection = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 pt-2">
               <Link
-                href="/signup"
+                href="/auth/signup"
                 className="inline-flex items-center justify-center bg-indigo-600 text-white px-8 py-4 rounded-xl hover:bg-indigo-700 transition-all font-semibold text-lg shadow-lg hover:shadow-xl"
               >
                 Get Started Free

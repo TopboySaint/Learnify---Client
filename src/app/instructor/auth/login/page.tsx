@@ -58,7 +58,7 @@ const InstructorLoginPage = () => {
                 type="email"
                 label="Email"
                 icon={Mail}
-                placeholder="john.doe@example.com"
+                placeholder="instructor@example.com"
               />
 
               {/* Password */}

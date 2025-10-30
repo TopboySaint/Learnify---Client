@@ -15,7 +15,7 @@ const CTASection = () => {
           instructors, and a thriving community.
         </p>
         <Link
-          href="/signup"
+          href="/auth/signup"
           className="inline-flex items-center bg-indigo-600 text-white px-10 py-5 rounded-xl hover:bg-indigo-700 transition-all font-bold text-lg shadow-lg hover:shadow-xl"
         >
           Get Started for Free

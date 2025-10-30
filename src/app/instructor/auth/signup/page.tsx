@@ -47,7 +47,7 @@ const InstructorSignupPage = () => {
                 type="text"
                 label="First Name"
                 icon={User}
-                placeholder="John"
+                placeholder="First Name"
               />
 
               {/* Last Name */}
@@ -57,7 +57,7 @@ const InstructorSignupPage = () => {
                 type="text"
                 label="Last Name"
                 icon={User}
-                placeholder="Doe"
+                placeholder="Last Name"
               />
 
               {/* Email */}
@@ -67,7 +67,7 @@ const InstructorSignupPage = () => {
                 type="email"
                 label="Email"
                 icon={Mail}
-                placeholder="john.doe@example.com"
+                placeholder="instructor@example.com"
               />
 
               {/* Password */}
